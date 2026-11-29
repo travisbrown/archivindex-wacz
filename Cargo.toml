@@ -7,7 +7,7 @@ authors = ["Travis Brown <travisrobertbrown@gmail.com>"]
 repository = "https://github.com/travisbrown/archivindex-wacz"
 keywords = ["warc", "web", "archive"]
 edition = "2024"
-rust-version = "1.98"
+rust-version = "1.100"
 readme = "README.md"
 license = "GPL-3.0-only"
 version = "0.1.0"
@@ -34,7 +34,7 @@ flate2 = { version = "1", default-features = false, features = ["miniz_oxide"] }
 fluent-uri = "0.4"
 jiff = { version = "1", default-features = false, features = ["std"] }
 proptest = { version = "1.11", features = ["attr-macro"] }
-redb = "4"
+redb = "5"
 serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", features = ["preserve_order"] }
 tempfile = "3"

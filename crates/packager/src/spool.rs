@@ -97,7 +97,7 @@ pub struct SpoolStore {
 impl SpoolStore {
     /// Create the database in an anonymous temporary file.
     pub fn new() -> Result<Self, Error> {
-        let backend = FileBackend::new(tempfile::tempfile()?).spool()?;
+        let backend = FileBackend::new(tempfile::tempfile()?);
         let database = redb::Database::builder()
             .create_with_backend(backend)
             .spool()?;

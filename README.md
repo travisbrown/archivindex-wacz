@@ -6,7 +6,7 @@
 [![license][license-badge]][gpl-3.0]
 
 Rust libraries and a command-line tool for packaging WARC captures as WACZ files and reading them.
-Requires Rust 1.98 or later.
+Requires Rust 1.100 or later.
 
 ## Crates
 
